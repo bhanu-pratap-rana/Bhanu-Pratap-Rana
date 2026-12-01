@@ -2,6 +2,8 @@
 
 <img src="banner.svg" alt="Bhanu Pratap Rana, Applied AI Engineer" width="100%">
 
+<img src="tagline.svg" alt="Rotating tagline" width="720">
+
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-bhanu--xi.vercel.app-5b7cff?style=for-the-badge&logo=vercel&logoColor=white)](https://bhanu-xi.vercel.app)
