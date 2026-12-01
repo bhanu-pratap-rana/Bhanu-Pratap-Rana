@@ -57,6 +57,21 @@ More on the [portfolio](https://bhanu-xi.vercel.app), including a copilot that a
 | **Frontend** | TypeScript, React, Next.js, React Native, Tailwind CSS |
 | **Cloud and tooling** | Docker, AWS (ECS and Fargate), Vercel, Git, pytest |
 
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhanu-pratap-rana/Bhanu-Pratap-Rana/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/bhanu-pratap-rana/Bhanu-Pratap-Rana/output/github-snake.svg" width="100%">
+</picture>
+
+<img alt="3D contribution graph" src="profile-3d-contrib/profile-night-view.svg" width="100%">
+
+<sub>Both graphs rebuild every day from my GitHub contributions.</sub>
+
+</div>
+
 ## Publications
 
 - **Transforming Hindi Library Automation: Semantic Search and AI-Enhanced Metadata**, book chapter, 71st Annual ILA International Conference Proceedings (2026)
@@ -74,6 +89,8 @@ More on the [portfolio](https://bhanu-xi.vercel.app), including a copilot that a
 | Jul 2024 – Dec 2024 | **Machine Learning Intern**, Bytical.ai (remote) |
 
 <div align="center">
+
+<a href="https://bhanu-xi.vercel.app/game.html"><b>Take a break: play Token Catcher</b></a> (catch RAG, dodge hallucinations)<br><br>
 
 <sub>Built to be read in a minute. The full story is on the <a href="https://bhanu-xi.vercel.app">portfolio</a>.</sub>
 
