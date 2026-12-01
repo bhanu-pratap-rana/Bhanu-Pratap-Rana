@@ -61,8 +61,7 @@ More on the [portfolio](https://bhanu-xi.vercel.app), including a copilot that a
 
 <div align="center">
 
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/bhanu-pratap-rana/Bhanu-Pratap-Rana/output/github-snake-dark.svg#gh-dark-mode-only" width="100%">
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/bhanu-pratap-rana/Bhanu-Pratap-Rana/output/github-snake.svg#gh-light-mode-only" width="100%">
+<img alt="Contribution snake" src="https://raw.githubusercontent.com/bhanu-pratap-rana/Bhanu-Pratap-Rana/output/github-snake-dark.svg" width="100%">
 
 <img alt="3D contribution graph" src="profile-3d-contrib/profile-night-view.svg" width="100%">
 
