@@ -23,7 +23,7 @@ I work across the whole stack: retrieval and agents, model work, async Python ba
 | **Role** | Technical Assistant / Computer Assistant, Kendriya Hindi Sansthan (ICSSR-funded ATAL AI project) |
 | **Also** | Co-Founder, Aura AI and Media |
 | **Focus** | Generative AI, RAG, AI agents, computer vision, multilingual and Indic NLP |
-| **Education** | M.Tech (Engineering Systems, Computer Science), Dayalbagh Educational Institute, Agra |
+| **Education** | M.Tech (Computational Science), Dayalbagh Educational Institute, Agra |
 | **Based in** | Agra, Uttar Pradesh, India |
 
 ## Selected work
